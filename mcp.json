@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vaultgate": {
+      "type": "http",
+      "url": "${BW_MCP_URL}"
+    }
+  }
+}
